@@ -499,24 +499,28 @@
   /* ── PRESS ───────────────────────────────────────────── */
   #prensa { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 80px 64px; }
   .press-header { margin-bottom: 48px; }
-  .press-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2px; }
+  .press-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
   .press-card {
     background: var(--bg); padding: 0;
     border: 1px solid var(--border);
     transition: border-color .2s;
     overflow: hidden;
+    display: flex; flex-direction: column;
   }
   .press-card:hover { border-color: var(--gold-dim); }
-  .press-card-body { padding: 28px 28px 24px; }
+  .press-card-body { padding: 28px 28px 24px; flex: 1; display: flex; flex-direction: column; }
   .press-source { font-size: .65rem; letter-spacing: .2em; color: var(--gold); text-transform: uppercase; margin-bottom: 14px; }
   .press-card h4 {
     font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 400;
     color: var(--white); line-height: 1.4; margin-bottom: 14px;
   }
+  .press-card p {
+    font-size: .83rem; color: var(--silver); line-height: 1.65; margin-bottom: 16px;
+  }
   .press-card a {
     font-size: .72rem; letter-spacing: .12em; color: var(--muted);
     text-decoration: none; text-transform: uppercase; transition: color .2s;
-    display: flex; align-items: center; gap: 6px;
+    display: flex; align-items: center; gap: 6px; margin-top: auto;
   }
   .press-card a:hover { color: var(--gold); }
   .press-card a svg { width: 10px; height: 10px; fill: currentColor; }
@@ -930,6 +934,17 @@
         <div class="press-source">Solo Agentes · Octubre 2026</div>
         <h4>Los V Premios Andaluces reivindican en Granada el valor de las agencias de viajes</h4>
         <a href="https://www.soloagentes.com/los-v-premios-andaluces-reivindican-en-granada-el-valor-de-las-agencias-de-viajes/" target="_blank">
+          Leer artículo <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="press-card">
+      <img src="img/prensa6.jpg" alt="Diario Ideal - Darío Gil en la gala Quién es Quién en el Auditorio de Caja Rural" class="press-card-img" style="object-position:center" loading="lazy">
+      <div class="press-card-body">
+        <div class="press-source">Diario Ideal · Noviembre 2026</div>
+        <h4>El talento no entiende de edades</h4>
+        <p>La gala «Quién es Quién» celebrada en el Auditorio de Caja Rural arrancó con una cuidada apertura artística a cargo del joven talento granadino Darío Gil, finalista de La Voz Kids 2026.</p>
+        <a href="https://www.ideal.es/granada/gala-reivindica-liderazgo-empresarial-granada-motor-social-20261112221014-nt.html" target="_blank">
           Leer artículo <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
         </a>
       </div>
